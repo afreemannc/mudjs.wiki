@@ -1,8 +1,8 @@
 ## Example
-var roomDescriptionField = roomCreationPrompt.newField('multitext');
-roomDescriptionField.name = 'description';
-roomDescriptionField.formatPrompt('Describe this room in detail.');
-roomCreationPrompt.addField(roomDescriptionField);
+`var roomDescriptionField = roomCreationPrompt.newField('multitext');`
+`roomDescriptionField.name = 'description';`
+`roomDescriptionField.formatPrompt('Describe this room in detail.');`
+`roomCreationPrompt.addField(roomDescriptionField);`
 
 ## Properties
 Multi-line text field
