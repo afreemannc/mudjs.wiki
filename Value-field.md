@@ -4,8 +4,8 @@
 
 `ridField.name = 'rid';`
 
-`ridField.value = currentRoom.rid;`
-`roomNameEditPrompt.addField(ridField);`
+`ridField.value = currentRoom.rid;
+roomNameEditPrompt.addField(ridField);`
 
 ## Properties
 Single value hidden field
