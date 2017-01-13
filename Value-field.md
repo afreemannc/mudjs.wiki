@@ -5,7 +5,6 @@
 `ridField.name = 'rid';`
 
 `ridField.value = currentRoom.rid;`
-
 `roomNameEditPrompt.addField(ridField);`
 
 ## Properties
