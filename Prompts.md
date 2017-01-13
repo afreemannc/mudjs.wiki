@@ -27,8 +27,8 @@ Start by creating a new prompt. Pass in the session object and a function to cal
 Currently supported:
 
   - [[text|Text-field]]: plaintext field, only accepts one line of input.
-  - select: select field, only accepts input from pre-defined list of options
-  - multitext: multi-line text field. Accepts one or more lines of text. (@@ to end input)
+  - [[select|Select-field]]: select field, only accepts input from pre-defined list of options
+  - [[multitext|Multitext-field]]: multi-line text field. Accepts one or more lines of text. (@@ to end input)
   - multiselect: select field, accepts one or more input options from predefined list
   - value: hidden field designed to pass a set value straight through to fieldValues
   - int: single value numeric field
