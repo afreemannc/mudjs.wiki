@@ -1,10 +1,10 @@
 ## Example
 
-`var startSelectField = startPrompt.newField('select');
-`startSelectField.name = 'startMode';
-`startSelectField.options = {l:'Login', c:'Create', q:'Quit'};
-`startSelectField.formatPrompt('Welcome, what would you like to do?');
-`startPrompt.addField(startSelectField);
+`var startSelectField = startPrompt.newField('select');`
+`startSelectField.name = 'startMode';`
+`startSelectField.options = {l:'Login', c:'Create', q:'Quit'};`
+`startSelectField.formatPrompt('Welcome, what would you like to do?');`
+`startPrompt.addField(startSelectField);`
 
 ## Properties
 Single select field
