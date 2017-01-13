@@ -1,6 +1,7 @@
 ## Example
 
 var ridField = roomNameEditPrompt('value');
+
 ridField.name = 'rid';
 ridField.value = currentRoom.rid;
 roomNameEditPrompt.addField(ridField);
