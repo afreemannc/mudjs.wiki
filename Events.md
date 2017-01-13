@@ -22,8 +22,11 @@ zoneQueue.on('zone' + zoneId', function() {
 
 Note: the zone tic interval is configurable for each zone so they may not all tic at the same time.
 
-###Container events
-Containers are anything that can hold items. Character inventory, equipment slots, rooms, and container objects are all considered containers. The Container itemMove event is triggered whenever an item moves from one container to another. To access this event:
+##Container events
+Containers are anything that can hold items. Character inventory, equipment slots, rooms, and container objects are all considered containers. The Containers global object fires events in response to changes in item disposition.
+
+###itemMove
+The itemMove event is triggered whenever an item moves from one container to another. To access this event:
 
 Containers.event.on('itemMove', function(session, item) {
   // respond to the item moving
