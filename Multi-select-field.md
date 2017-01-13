@@ -2,7 +2,10 @@
 
 `var itemFlagsField = itemCreationPrompt.newField('multiselect');`
 `itemFlagsField.name = 'flags';`
-`itemFlagsField.options = {0:'NONE', c:'CONTAINER', w:'WIELD'}`
+`itemFlagsField.options = {`
+   `0:'NONE',`
+   `c:'CONTAINER',`
+   `w:'WIELD'};`
 `itemFlagsField.formatPrompt('What flags should be applied to this item?');`
 `itemCreationPrompt.addField(itemFlagsField);`
 
