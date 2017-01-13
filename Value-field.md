@@ -1,9 +1,9 @@
 ## Example
 
-`var ridField = roomNameEditPrompt('value');
+var ridField = roomNameEditPrompt('value');
 ridField.name = 'rid';
 ridField.value = currentRoom.rid;
-roomNameEditPrompt.addField(ridField);`
+roomNameEditPrompt.addField(ridField);
 
 ## Properties
 Single value hidden field
