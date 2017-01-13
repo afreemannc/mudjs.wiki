@@ -29,8 +29,17 @@ Currently supported:
   - [[text|Text-field]]: plaintext field, only accepts one line of input.
   - [[select|Select-field]]: select field, only accepts input from pre-defined list of options
   - [[multitext|Multitext-field]]: multi-line text field. Accepts one or more lines of text. (@@ to end input)
-  - multiselect: select field, accepts one or more input options from predefined list
-  - value: hidden field designed to pass a set value straight through to fieldValues
+  - [[multiselect|Multiselect-field]]: select field, accepts one or more input options from predefined list
+  - [[value|Value-field]]: hidden field designed to pass a set value straight through to fieldValues
   - int: single value numeric field
   - dice: text field that accepts dice format (<number of>d<dice size> ex: 2d6)
   - fieldgroup: a logical grouping of fields that have data stored in a group and accept multiple values.
+
+## Conditional fields
+
+
+## Field Groups
+
+## Overriding standard field behavior
+
+## Creating a new field type
