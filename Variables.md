@@ -4,9 +4,9 @@ Usage:
 
 To set a variable:
 
-Variables.set(<var name>, <var value>);
+`Variables.set(<var name>, <var value>);`
 
 To retrieve a variable:
 
-Variables.get(<var name>);
+`Variables.get(<var name>);`
 
